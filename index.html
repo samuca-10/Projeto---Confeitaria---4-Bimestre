@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Início - Açúcar & Encanto</title>
+</head>
+<body>
+
+    <header>
+        <div class="marca">
+            <h1>Açúcar & Encanto</h1>
+            <h3>O Gosto que te Encanta!</h3>
+        </div>
+
+        <nav class="link">
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Sobre a Confeitaria</a>
+            <a href="cardapio.html">Cardápio</a>
+            <a href="pedidos.html">Pedidos</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="boas-vindas">
+            <h1>Bem-vindo à Açúcar & Encanto!</h1>
+            <p>Digite seu nome para uma recepção especial:</p>
+
+            <div class="form-nome">
+                <input type="text" id="nome" placeholder="Seu nome...">
+                <button id="enviar">Enviar</button>
+            </div>
+
+            <h2 id="resultado"></h2>
+            <p id="continuação_da_mensagem"></p>
+
+            <div class="photos" style="display: none;">
+                <div class="card-destaque">
+                    <img src="https://dafeiraaobaile.com.br/wp-content/uploads/2023/02/Dafeiraaobaile-Novembro-59.jpg" alt="Bolo de chocolate">
+                    <h3>Bolo de Chocolate</h3>
+                    <p>R$ 12,00</p>
+                </div>
+                <div class="card-destaque">
+                    <img src="https://viverdeconfeitaria.com.br/_next/image?url=https%3A%2F%2Fmxjvevmsioevluhkleup.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fblog-images%2Fposts%2Fbrownie-recheado-camadas-dia-pais.webp&w=3840&q=75" alt="Brownie">
+                    <h3>Brownie</h3>
+                    <p>R$ 8,00</p>
+                </div>
+                <div class="card-destaque">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv5ag3DiUffEbgDXWhRk-Yi6p4ZHYEXDrATmo3uqVqmv2KxnZ2ZP7he_2d&s=10" alt="Cappuccino">
+                    <h3>Cappuccino</h3>
+                    <p>R$ 9,00</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <h2>© Açúcar e Encanto Produções</h2>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

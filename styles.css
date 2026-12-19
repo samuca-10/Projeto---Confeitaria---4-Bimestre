@@ -1,0 +1,312 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #fff5f8;
+    color: #880e4f;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #e04a9b;
+    color: white;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header .marca h1 {
+    font-size: 1.8rem;
+}
+
+header .marca h3 {
+    font-weight: normal;
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+header .link {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+header .link a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+}
+
+header .link a:hover {
+    background-color: #880e4f;
+}
+
+main {
+    flex: 1;
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.boas-vindas {
+    background-color: #fce4ec;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.form-nome {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.form-nome input {
+    padding: 10px 15px;
+    border: 1px solid #e04a9b;
+    border-radius: 8px;
+    width: 240px;
+}
+
+.form-nome button {
+    padding: 10px 20px;
+    background-color: #e04a9b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.form-nome button:hover {
+    background-color: #880e4f;
+}
+
+#resultado {
+    margin-bottom: 15px;
+}
+
+.photos {
+    margin-top: 25px;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card-destaque {
+    background-color: white;
+    border: 1px solid #f8bbd0;
+    border-radius: 12px;
+    padding: 15px;
+    width: 240px;
+    box-shadow: 0 4px 8px rgba(136, 14, 79, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.card-destaque img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+.card-destaque h3 {
+    color: #e04a9b;
+    font-size: 1.1rem;
+    margin-top: 4px;
+}
+
+.card-destaque p {
+    font-weight: bold;
+    color: #880e4f;
+}
+
+.sobre {
+    background-color: #fce4ec;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.sobre h1 {
+    color: #e04a9b;
+    margin-bottom: 10px;
+}
+
+.sobre h2 {
+    margin-top: 25px;
+    color: #880e4f;
+}
+
+.sobre p {
+    margin-top: 5px;
+    line-height: 1.6;
+}
+
+#cardapio {
+    padding: 25px;
+    background-color: #fce4ec;
+    border-radius: 15px;
+    color: #880e4f;
+}
+
+#cardapio h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #e04a9b;
+}
+
+.grid-cardapio {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.categoria-cardapio {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #f8bbd0;
+    box-shadow: 0 4px 8px rgba(136, 14, 79, 0.08);
+}
+
+.categoria-cardapio h2 {
+    color: #e04a9b;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #f8bbd0;
+}
+
+.categoria-cardapio ul {
+    list-style: none;
+}
+
+.categoria-cardapio li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px dashed #f8bbd0;
+    font-size: 0.95rem;
+}
+
+.categoria-cardapio li:last-child {
+    border-bottom: none;
+}
+
+.categoria-cardapio .preco {
+    font-weight: bold;
+    color: #880e4f;
+    white-space: nowrap;
+    margin-left: 10px;
+}
+
+#areaPedidos {
+    padding: 25px;
+    background-color: #f8bbd0;
+    color: #880e4f;
+    border-radius: 15px;
+}
+
+#areaPedidos h2 {
+    margin-bottom: 10px;
+}
+
+.formulario-pedido {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 380px;
+    margin: 20px 0 25px;
+}
+
+.formulario-pedido input,
+.formulario-pedido select {
+    padding: 10px;
+    border: 1px solid #e04a9b;
+    border-radius: 8px;
+}
+
+.formulario-pedido button,
+.btn-finalizar {
+    padding: 12px 18px;
+    background-color: #e04a9b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.formulario-pedido button:hover,
+.btn-finalizar:hover {
+    background-color: #880e4f;
+}
+
+.btn-finalizar {
+    margin-top: 15px;
+}
+
+.confirmacao {
+    display: none;
+    margin-top: 5px;
+    padding: 10px;
+    background-color: #e04a9b;
+    color: #ffffff;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+#listaPedidos {
+    margin: 15px 0;
+    list-style: none;
+}
+
+#listaPedidos li {
+    margin-bottom: 10px;
+}
+
+.removerPedido {
+    margin-left: 10px;
+    padding: 4px 10px;
+    background-color: #e04a9b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+footer {
+    background-color: #e04a9b;
+    color: white;
+    text-align: center;
+    padding: 8px;
+    margin-top: 20px;
+}
+
+footer h2 {
+    font-size: 0.9rem;
+    font-weight: normal;
+}

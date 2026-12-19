@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Pedidos - Açúcar & Encanto</title>
+</head>
+<body>
+
+    <header>
+        <div class="marca">
+            <h1>Açúcar & Encanto</h1>
+            <h3>O Gosto que te Encanta!</h3>
+        </div>
+
+        <nav class="link">
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Sobre a Confeitaria</a>
+            <a href="cardapio.html">Cardápio</a>
+            <a href="pedidos.html">Pedidos</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="areaPedidos">
+            <h2>Faça seu pedido! </h2>
+            <p>Escolha um item, a quantidade e clique em adicionar. Pode repetir para pedir mais coisas!</p>
+
+            <div class="formulario-pedido">
+                <label for="produto">Produto:</label>
+                <select id="produto">
+                    <optgroup label="Bolos">
+                        <option value="Bolo de chocolate" data-preco="12">Bolo de chocolate - R$ 12,00</option>
+                        <option value="Bolo de cenoura com chocolate" data-preco="10">Bolo de cenoura com chocolate - R$ 10,00</option>
+                        <option value="Bolo de red velvet" data-preco="15">Bolo de red velvet - R$ 15,00</option>
+                        <option value="Bolo de morango" data-preco="15">Bolo de morango - R$ 15,00</option>
+                        <option value="Bolo de prestígio" data-preco="14">Bolo de prestígio - R$ 14,00</option>
+                        <option value="Bolo de doce de leite" data-preco="14">Bolo de doce de leite - R$ 14,00</option>
+                    </optgroup>
+                    <optgroup label="Doces">
+                        <option value="Brigadeiro" data-preco="4">Brigadeiro - R$ 4,00</option>
+                        <option value="Beijinho" data-preco="4">Beijinho - R$ 4,00</option>
+                        <option value="Brownie" data-preco="8">Brownie - R$ 8,00</option>
+                        <option value="Cupcake de chocolate" data-preco="9">Cupcake de chocolate - R$ 9,00</option>
+                        <option value="Cupcake de baunilha" data-preco="8">Cupcake de baunilha - R$ 8,00</option>
+                        <option value="Cookie com gotas de chocolate" data-preco="7">Cookie com gotas de chocolate - R$ 7,00</option>
+                    </optgroup>
+                    <optgroup label="Padaria e Lanches">
+                        <option value="Croissant de chocolate" data-preco="10">Croissant de chocolate - R$ 10,00</option>
+                        <option value="Croissant de queijo" data-preco="9">Croissant de queijo - R$ 9,00</option>
+                        <option value="Pão de queijo" data-preco="6">Pão de queijo - R$ 6,00</option>
+                        <option value="Torta salgada" data-preco="12">Torta salgada - R$ 12,00</option>
+                        <option value="Sanduíche natural" data-preco="14">Sanduíche natural - R$ 14,00</option>
+                    </optgroup>
+                    <optgroup label="Tortas">
+                        <option value="Torta de morango" data-preco="12">Torta de morango - R$ 12,00</option>
+                        <option value="Torta de limão" data-preco="11">Torta de limão - R$ 11,00</option>
+                        <option value="Cheesecake de frutas vermelhas" data-preco="16">Cheesecake de frutas vermelhas - R$ 16,00</option>
+                        <option value="Banoffee" data-preco="15">Banoffee - R$ 15,00</option>
+                        <option value="Torta de chocolate" data-preco="14">Torta de chocolate - R$ 14,00</option>
+                    </optgroup>
+                    <optgroup label="Bebidas">
+                        <option value="Espresso" data-preco="5">Espresso - R$ 5,00</option>
+                        <option value="Cappuccino" data-preco="9">Cappuccino - R$ 9,00</option>
+                        <option value="Café com leite" data-preco="7">Café com leite - R$ 7,00</option>
+                        <option value="Chocolate quente" data-preco="10">Chocolate quente - R$ 10,00</option>
+                        <option value="Suco natural" data-preco="8">Suco natural - R$ 8,00</option>
+                        <option value="Milk-shake" data-preco="15">Milk-shake - R$ 15,00</option>
+                    </optgroup>
+                    <optgroup label="Sobremesas">
+                        <option value="Brownie com sorvete" data-preco="18">Brownie com sorvete - R$ 18,00</option>
+                        <option value="Taça de morango com chocolate" data-preco="20">Taça de morango com chocolate - R$ 20,00</option>
+                        <option value="Petit gâteau" data-preco="18">Petit gâteau - R$ 18,00</option>
+                        <option value="Açaí com frutas" data-preco="16">Açaí com frutas - R$ 16,00</option>
+                    </optgroup>
+                </select>
+
+                <label for="quantidade">Quantidade:</label>
+                <input type="number" id="quantidade" min="1" value="1">
+
+                <button id="adicionarPedido">Adicionar ao pedido</button>
+                <p id="mensagemConfirmacao" class="confirmacao"></p>
+            </div>
+
+            <h3>Seu carrinho:</h3>
+            <ul id="listaPedidos"></ul>
+            <h3 id="valorTotal">Total: R$ 0,00</h3>
+
+            <button id="finalizarPedido" class="btn-finalizar">Finalizar Pedido</button>
+        </section>
+    </main>
+
+    <footer>
+        <h2>© Açúcar e Encanto Produções</h2>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
