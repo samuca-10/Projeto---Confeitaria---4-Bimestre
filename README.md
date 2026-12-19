@@ -1,1 +1,29 @@
 # Projeto---Confeitaria---4-Bimestre
+
+## Componentes
+- Amabili Thaíne Bezerra da Silva.
+- Isabela Vitória Cardoso de Araújo.
+- Samuel Nóbrega Rocha Medeiros.
+- Sofia Mayara Olívio Nóbrega.
+
+## Tema
+O tema "Confeitaria" foi decidido por uma escolha coletiva do grupo, visto que já foi desenvolvido outro projeto com a mesma temática, só # que desta vez decidimos adaptar o mesmo para a criação de um site usando as linguagens de programação: html, css e java script.
+
+## Lista das páginas
+Início: É a página de boas-vindas do site. Ela permite que o visitante digite seu nome para receber uma saudação personalizada e, em seguida, exibe em destaque alguns dos produtos mais queridos da confeitaria (Bolo de Chocolate, Brownie e Cappuccino) com suas respectivas fotos e preços.
+
+Sobre a Confeitaria: Apresenta a história e a essência da marca. Nela, o visitante conhece quem é a Açúcar & Encanto, como o projeto começou, qual é o objetivo da confeitaria, o significado do slogan "O Gosto que te Encanta!" e a inspiração por trás da identidade visual e das cores rosa.
+
+Cardápio: Reúne todos os produtos disponíveis com seus respectivos preços, organizados em seis categorias: Bolos, Doces, Padaria e Lanches, Tortas, Bebidas e Sobremesas.
+
+Pedidos: Funciona como uma área interativa de carrinho de compras. O cliente pode escolher os itens do cardápio, definir a quantidade, adicionar ou remover produtos da lista, acompanhar o valor total atualizado automaticamente e finalizar o pedido com um resumo completo em tela.
+
+## IA
+Em caso de dúvidas de como utilizar o Java Script, utilizamos a IA para nos auxiliar a partir de dicas como a criação de botões e do # input, o alert.
+
+## Explicação Individual
+Samuel: Começamos com a construção do design do site, sua cores, representações, fontes e tudo mais. Depois construir o rodapé e o cabeçalho de todo o site, apliquei links, construir o slogan, criei o index.html onde desenvolvi a página por completa aliado aos documentos de css e Java Script externos.
+
+# Senti dificuldades pra deixar o footer lá em baixo, aí descobrir como usar o "height = 100vh" e deu certo, além do mais acrescentei à tag main o flex: 1 para preencher todo o conteúdo e deixar lá em baixo somente o rodapé. 
+
+# De início queria deixar os itens escondidos e só fazer aparecer depois que clicasse no botão. Deu certo ao descobrir que bastava eu seguir esses comandos dentro dos valores que iriam aparecer na tela ao apertar o botão Enviar.
